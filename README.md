@@ -29,7 +29,7 @@ FixFlow is a full-stack, multimodal AI application designed to bridge the gap be
 *   **SQLite + SQLAlchemy** (Relational database for permanent case EMR tracking)
 
 ### AI Engine
-*   **Google Gemini 1.5 Flash** (via `google-genai` SDK) for V1 Cloud Vision.
+*   **Google Gemini 2.5 Flash** (via `google-genai` SDK) for V1 Cloud Vision.
 *   *(Upcoming V2 Architecture: Local Execution via Ollama & Llama 3.2 Vision)*
 
 ---
